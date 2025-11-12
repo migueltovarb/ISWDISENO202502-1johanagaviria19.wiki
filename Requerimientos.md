@@ -2,9 +2,104 @@
 
 1.1 Gestión de pedidos
 
-RF1. El sistema debe permitir registrar un nuevo pedido con un número de pedido único.
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
 
-RF2. El sistema debe permitir ingresar el nombre o identificación del cliente asociado al pedido.
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	white-space:normal;}
+.xl66
+	{vertical-align:middle;
+	white-space:normal;}
+.xl67
+	{font-weight:700;
+	vertical-align:middle;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Identificador | RF-001
+-- | --
+Nombre | Registro de pedido
+Descripción | El sistema debe permitir registrar   un nuevo pedido con un número de pedido único.
+Prioridad | Alta
+
+
+
+</body>
+
+</html>
+
+
+<html>
+<body>
+<!--StartFragment--><h2 data-start="337" data-end="371">1. Requerimientos Funcionales</h2>
+<p data-start="372" data-end="417">Estos describen lo que el sistema debe hacer.</p>
+<hr data-start="419" data-end="422">
+<h2 data-start="424" data-end="449">1.1 Gestión de Pedidos</h2>
+<h3 data-start="451" data-end="458">RF1</h3>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Identificador | RF-001
+-- | --
+Nombre | Registro de pedido
+Descripción | El sistema debe permitir registrar un nuevo pedido con un número de pedido único.
+Prioridad | Alta
+
+</div></div>
+<!--EndFragment-->
+</body>
+</html>
 
 RF3. El sistema debe permitir seleccionar productos del menú, indicando cantidad y valor unitario.
 
