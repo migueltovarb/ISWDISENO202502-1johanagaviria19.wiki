@@ -801,6 +801,7 @@ Prioridad | Alta
 
 </html>
 
+1.2 Gestión de Productos y Menú
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -815,7 +816,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -863,7 +863,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -896,7 +895,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -944,7 +942,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -976,7 +973,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1024,7 +1020,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1042,6 +1037,7 @@ Prioridad | Alta
 
 </html>
 
+1.3 Gestión de Usuarios y Roles
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1056,7 +1052,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1104,7 +1099,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1136,7 +1130,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1184,7 +1177,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1217,7 +1209,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1265,7 +1256,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1298,7 +1288,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1346,7 +1335,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1364,7 +1352,7 @@ Prioridad | Alta
 
 </html>
 
-
+1.4 Consultas y Reportes
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -1379,7 +1367,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1427,7 +1414,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1459,7 +1445,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1507,7 +1492,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1539,7 +1523,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1587,7 +1570,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
@@ -1620,7 +1602,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -1668,7 +1649,6 @@ td
 	vertical-align:middle;
 	white-space:normal;}
 -->
-</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
