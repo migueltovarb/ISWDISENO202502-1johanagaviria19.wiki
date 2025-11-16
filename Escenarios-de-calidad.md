@@ -15,8 +15,8 @@ href="file:///C:/Users/johan/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xm
 <body link=blue vlink=purple>
 
 
-ID | Atributo | Fuente | Estimulo | Artefacto | Ambiente | Respuesta | Medida de   respuesta |
--- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ID | Atributo | Fuente | Estimulo | Artefacto | Ambiente | Respuesta | Medida de   respuesta
+-- | -- | -- | -- | -- | -- | -- | --
 RFN001 | Rendimiento | Usuario | Registro de un nuevo pedido | Sistema de gestión de pedidos | Operación normal | El sistema procesa y confirma el pedido sin demora | Tiempo máximo ≤ 5 segundos |
 RFN002 | Rendimiento | Múltiples usuarios | Envío simultáneo de varios pedidos | Servidor del sistema | Operación normal | El sistema registra todos los pedidos correctamente | Sin pérdida de datos |
 RFN003 | Usabilidad | Usuario nuevo | Interacción inicial con la interfaz | Interfaz gráfica del sistema | Operación normal | El usuario comprende cómo usar el sistema sin capacitación | Tiempo de aprendizaje ≤ 10 minutos | 
