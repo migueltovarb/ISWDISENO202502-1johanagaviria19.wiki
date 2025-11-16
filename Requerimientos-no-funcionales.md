@@ -1,5 +1,6 @@
 ✨ 2. REQUERIMIENTOS NO FUNCIONALES ✨
 
+2.1 Rendimiento
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -61,7 +62,7 @@ Medición | Cumplimiento total si se procesan   varios pedidos concurrentes sin 
 
 </html>
 
-
+2.2 Usabilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -154,7 +155,7 @@ Medición | Cumplimiento total si el   comprobante incluye datos de cliente, pro
 
 </html>
 
-
+2.3 Seguridad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -247,7 +248,7 @@ Medición | Cumplimiento total si los datos   están cifrados y los registros de
 
 </html>
 
-
+2.4 Disponibilidad y Confiabilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -309,7 +310,7 @@ Medición | Cumplimiento total si las copias   de seguridad se realizan y restau
 
 </html>
 
-
+2.5 Mantenibilidad y Escalabilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -369,7 +370,7 @@ Medición | Cumplimiento total si se agregan   nuevas funcionalidades sin afecta
 
 </html>
 
-
+2.6 Compatibilidad
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
