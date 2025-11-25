@@ -1,3 +1,4 @@
+### 📍 Módulo: Gestión de Pedidos
 | ID | Historia de Usuario | Criterios de Aceptación |
 |----|--------------------|------------------------|
 | HU1 | **Registro de Pedido con Número Único**<br>Como empleado<br>Quiero registrar un pedido con un número único<br>Para mantener el control y trazabilidad de cada venta | - Número generado automáticamente<br>- Secuencial (#0001, #0002...)<br>- Sin duplicados<br>- Visible arriba del formulario<br>- No editable<br>- Error si hay conflicto<br>- Se mantiene al actualizar estado |
@@ -10,3 +11,26 @@
 | HU8 | **Edición de Pedidos Pendientes**<br>Como empleado<br>Quiero modificar pedidos antes de confirmarlos<br>Para corregir errores | - Editar solo en "Pendiente"<br>- Se permiten cambios en productos, cliente, pago<br>- Número no cambia<br>- Eliminar solo en Pendiente<br>- Auditoría de cambios<br>- Confirmación antes de eliminar |
 | HU9 | **Bloqueo de Edición según Estado**<br>Como empleado<br>Quiero bloqueo una vez en preparación<br>Para integridad del proceso | - Sin edición en: En preparación, Listo, Entregado<br>- Solo se cambia estado<br>- Administrador puede editar (registrado)<br>- Indicador de bloqueo visual |
 | HU10 | **Generación de Comprobante**<br>Como empleado<br>Quiero comprobante imprimible o visible<br>Para entregar al cliente | - Botón disponible tras confirmar<br>- Incluye datos del restaurante<br>- Número, fecha, cajero<br>- Detalle productos<br>- Totales y método de pago<br>- Opción imprimir y ver<br>- Formato para papel térmico<br>- Mensaje de agradecimiento |
+
+### 📍 Módulo: Gestión de Productos
+| ID | Historia de Usuario | Criterios de Aceptación |
+|----|--------------------|------------------------|
+| HU11 | **Registro de Productos**<br>Como Administrador<br>Quiero registrar productos<br>Para mantener actualizado el menú | - Campos obligatorios: nombre, categoría, precio<br>- Nombre 3-100 caracteres<br>- Precio numérico positivo<br>- Switch disponibilidad<br>- SKU opcional<br>- Subir imagen JPG/PNG<br>- Validaciones y mensajes<br>- Vista previa |
+| HU12 | **Organización por Categorías**<br>Como administrador<br>Quiero categorizar productos<br>Para facilitar la búsqueda | - CRUD de categorías<br>- Nombre único + icono o color<br>- Reordenar categorías<br>- Reasignar productos si se elimina categoría<br>- Confirmación al eliminar |
+| HU13 | **CRUD de Productos**<br>Como administrador<br>Quiero gestionar productos<br>Para actualizar información | - Crear, editar, eliminar<br>- Eliminados = inactivos<br>- Búsqueda por nombre o SKU<br>- Tabla con paginación<br>- Filtros por categoría y disponibilidad<br>- Auditoría de modificaciones |
+
+### 📍 Módulo: Gestión de Usuarios
+| ID | Historia de Usuario | Criterios de Aceptación |
+|----|--------------------|------------------------|
+| HU14 | **Registro y Autenticación de Usuarios**<br>Como administrador<br>Quiero control de acceso seguro<br>Para proteger el sistema | - Usuario único 4-20 caracteres<br>- Contraseña fuerte (mín. 8 con mayúscula y número)<br>- Hash de contraseñas<br>- Login seguro<br>- Bloqueo tras 3 intentos (5 min)<br>- Timeout 30 minutos |
+| HU15 | **Diferenciación de Roles**<br>Como administrador<br>Quiero roles con permisos<br>Para asignar responsabilidades | - Roles: Admin/Cajero<br>- Menú dinámico según rol<br>- Validación backend<br>- Opciones no autorizadas ocultas<br>- Indicador visual de rol |
+| HU16 | **Funcionalidades del Administrador**<br>Como administrador<br>Quiero gestionar sistema completo<br>Para operación general | - Gestión de usuarios, productos, reportes, categorías, configuración<br>- Ver todos los pedidos<br>- Reportes por fecha |
+| HU17 | **Funcionalidades del Cajero**<br>Como cajero<br>Quiero gestionar pedidos<br>Para administrar ventas | - Gestión pedidos pendientes<br>- Generar comprobantes<br>- Acceso solo lectura al menú<br>- Sin acceso a administración |
+
+### 📍 Módulo: Historial y Reportes
+| ID | Historia de Usuario | Criterios de Aceptación |
+|----|--------------------|------------------------|
+| HU18 | **Historial de Pedidos**<br>Como administrador<br>Quiero mantener historial<br>Para consultar ventas | - Nunca borrar pedidos<br>- Guardar datos completos y cambios<br>- Paginación<br>- Ver detalles |
+| HU19 | **Búsqueda y Filtros de Pedidos**<br>Como admin o cajero<br>Quiero buscar pedidos rápidamente | - Filtros por fecha, cliente, estado, pago, número<br>- Combinar filtros<br>- Exportar PDF/Excel |
+| HU20 | **Reportes de Ventas**<br>Como administrador<br>Quiero reportes automáticos<br>Para análisis de desempeño | - Rangos de fechas<br>- Totales y ticket promedio<br>- Gráficas<br>- Exportar / imprimir |
+| HU21 | **Métricas y Dashboards**<br>Como administrador<br>Quiero dashboard con KPIs<br>Para decisiones basadas en datos | - Tarjetas resumen<br>- Top productos<br>- Ventas por empleado y método<br>- Filtros de tiempo<br>- Exportar métricas |
